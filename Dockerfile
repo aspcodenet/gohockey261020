@@ -8,7 +8,7 @@ FROM alpine:latest
 RUN apk --no-cache add ca-certificates
 WORKDIR /root/
 COPY --from=builder /go/bin/gohockey261020 .
-COPY config.yaml ./config.yaml
-COPY config.yaml ./configProduction.yaml
+COPY config.yml ./config.yml
+COPY config.yml ./configProduction.yml
 EXPOSE 8080
 ENTRYPOINT ["./gohockey261020"]
