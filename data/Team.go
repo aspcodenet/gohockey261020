@@ -6,3 +6,5 @@ type Team struct {
 	Players []HockeyPlayer
 	Test    int
 }
+
+//testar

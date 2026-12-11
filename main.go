@@ -4,7 +4,7 @@ package main
 //  - multithreaded - goroutines
 //  - webserver - ta emot http   <---- tredjepartsmodul Go Gin
 // -  json, web
-
+// - Testar Github
 import (
 	"errors"
 	"fmt"
@@ -69,12 +69,12 @@ func updatePlayerById(c *gin.Context) {
 func createNewPlayer(c *gin.Context) {
 	//sdfsdfsdfsfdsdf
 	// eftersom vi kör REST och JSON så är tanken - en client, typ
-	//{
-	//"name": "Stefan",
-	//"Team": "Bla",
-	//"Jersey": 11,
-	//"Age": 11
-	//}
+	// {
+	// "name": "Stefan",
+	// "Team": "Bla",
+	// "Jersey": 11,
+	// "Age": 11
+	// }
 	var err error
 	var player data.HockeyPlayer
 
